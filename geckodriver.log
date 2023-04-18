@@ -1,0 +1,1069 @@
+1676353004673	geckodriver	INFO	Listening on 127.0.0.1:61067
+1676353771642	geckodriver	INFO	Listening on 127.0.0.1:61310
+1676353774684	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61311" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileL1jI9C"
+1676353775573	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676353775579	Marionette	INFO	Listening on port 61318
+WebDriver BiDi listening on ws://127.0.0.1:61311
+Read port: 61318
+1676353775747	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileL1jI9C\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61311/devtools/browser/1c1fe19d-8fda-42be-95c8-488093245a8a
+1676353780465	Marionette	WARN	Ignoring event 'DOMContentLoaded' because document has an invalid readyState of 'complete'.
+[2023-02-14T05:49:42Z ERROR mp4parse] Found 2 nul bytes in "\0\0"
+[2023-02-14T05:49:42Z ERROR mp4parse] Found 2 nul bytes in "\0\0"
+[2023-02-14T05:49:42Z ERROR mp4parse] Found 2 nul bytes in "\0\0"
+[2023-02-14T05:49:42Z ERROR mp4parse] Found 2 nul bytes in "\0\0"
+[2023-02-14T05:49:42Z ERROR mp4parse] Found 2 nul bytes in "\0\0"
+[2023-02-14T05:49:42Z ERROR mp4parse] Found 2 nul bytes in "\0\0"
+[Child 19696, MediaDecoderStateMachine #1] WARNING: Decoder=2349ab3a700 state=DECODING_METADATA Decode metadata failed, shutting down decoder: file /builds/worker/checkouts/gecko/dom/media/MediaDecoderStateMachine.cpp:372
+[Child 19696, MediaDecoderStateMachine #1] WARNING: Decoder=2349ab3a700 Decode error: NS_ERROR_DOM_MEDIA_METADATA_ERR (0x806e0006) - static MP4Metadata::ResultAndByteBuffer __cdecl mozilla::MP4Metadata::Metadata(mozilla::ByteStream *): Cannot parse metadata: file /builds/worker/checkouts/gecko/dom/media/MediaDecoderStateMachineBase.cpp:164
+[Child 19696, MediaDecoderStateMachine #1] WARNING: Decoder=2349ab3aa00 state=DECODING_METADATA Decode metadata failed, shutting down decoder: file /builds/worker/checkouts/gecko/dom/media/MediaDecoderStateMachine.cpp:372
+[Child 19696, MediaDecoderStateMachine #1] WARNING: Decoder=2349ab3aa00 Decode error: NS_ERROR_DOM_MEDIA_METADATA_ERR (0x806e0006) - static MP4Metadata::ResultAndByteBuffer __cdecl mozilla::MP4Metadata::Metadata(mozilla::ByteStream *): Cannot parse metadata: file /builds/worker/checkouts/gecko/dom/media/MediaDecoderStateMachineBase.cpp:164
+1676353797030	Marionette	INFO	Stopped listening on port 61318
+Dynamically enable window occlusion 1
+1676353943747	geckodriver	INFO	Listening on 127.0.0.1:61532
+1676353946763	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61533" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileGTSyQi"
+1676353947072	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676353947077	Marionette	INFO	Listening on port 61540
+Read port: 61540
+WebDriver BiDi listening on ws://127.0.0.1:61533
+1676353947195	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileGTSyQi\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61533/devtools/browser/1ab9267c-9e6d-4a82-968f-5b7d4f2e56d5
+1676353964090	Marionette	INFO	Stopped listening on port 61540
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61553" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileI2IRns"
+1676353952629	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676353952635	Marionette	INFO	Listening on port 61576
+WebDriver BiDi listening on ws://127.0.0.1:61553
+Read port: 61576
+1676353952941	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileI2IRns\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61553/devtools/browser/da97dce7-88a2-46df-a00f-717f89c7bab4
+1676353964584	Marionette	INFO	Stopped listening on port 61576
+Dynamically enable window occlusion 1
+1676353977707	geckodriver	INFO	Listening on 127.0.0.1:61607
+1676353980743	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61608" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileUqjL4w"
+1676353981043	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676353981048	Marionette	INFO	Listening on port 61616
+Read port: 61616
+WebDriver BiDi listening on ws://127.0.0.1:61608
+1676353981166	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileUqjL4w\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61608/devtools/browser/5bc19dc4-51fc-4123-bf23-00fb4047c786
+1676354211118	Marionette	INFO	Stopped listening on port 61616
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61627" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileNeYIuj"
+1676353986255	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676353986260	Marionette	INFO	Listening on port 61651
+WebDriver BiDi listening on ws://127.0.0.1:61627
+Read port: 61651
+1676353986517	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileNeYIuj\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61627/devtools/browser/84a76d12-74f8-42d1-81c6-573aa44b0854
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676354553145	Marionette	INFO	Stopped listening on port 61651
+Dynamically enable window occlusion 1
+Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354343369	Marionette	INFO	Listening on port 60615
+WebDriver BiDi listening on ws://127.0.0.1:60608
+Read port: 60615
+1676354343516	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilevHiqzx\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60608/devtools/browser/772ebc1c-b79e-40cb-9c13-561173a33483
+1676354553989	Marionette	INFO	Stopped listening on port 60615
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "60687" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile3xi9vh"
+1676354411154	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354411158	Marionette	INFO	Listening on port 60694
+Read port: 60694
+WebDriver BiDi listening on ws://127.0.0.1:60687
+1676354411279	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile3xi9vh\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60687/devtools/browser/9070fd47-afd4-4c2e-9553-ccf9c0f2b5e0
+1676354554846	Marionette	INFO	Stopped listening on port 60694
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64312" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilefck6z6"
+1676354526039	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354526044	Marionette	INFO	Listening on port 64320
+Read port: 64320
+WebDriver BiDi listening on ws://127.0.0.1:64312
+1676354526173	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilefck6z6\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64312/devtools/browser/102174bc-cc1e-468b-b831-00d4aefc821c
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676354733231	Marionette	INFO	Stopped listening on port 64320
+Dynamically enable window occlusion 1
+Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354678102	Marionette	INFO	Listening on port 64498
+WebDriver BiDi listening on ws://127.0.0.1:64491
+Read port: 64498
+1676354678358	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileyyVNoH\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64491/devtools/browser/624ee84c-d49a-4cdb-9a38-d63c1ccb07f5
+1676354731108	Marionette	INFO	Stopped listening on port 64498
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64569" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJH0ItI"
+1676354727586	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354727591	Marionette	INFO	Listening on port 64586
+WebDriver BiDi listening on ws://127.0.0.1:64569
+Read port: 64586
+1676354727898	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJH0ItI\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64569/devtools/browser/84464d4b-c97c-4aef-a10e-a964c783b21d
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676354798530	Marionette	INFO	Stopped listening on port 64586
+Dynamically enable window occlusion 1
+1676354800874	geckodriver	INFO	Listening on 127.0.0.1:64671
+1676354803917	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64672" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile3JmpPO"
+1676354804252	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354804258	Marionette	INFO	Listening on port 64680
+WebDriver BiDi listening on ws://127.0.0.1:64672
+Read port: 64680
+1676354804546	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile3JmpPO\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64672/devtools/browser/3e4accd5-b38d-46d4-99fd-3031da376761
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676354844660	Marionette	INFO	Stopped listening on port 64680
+Dynamically enable window occlusion 1
+1676354846455	geckodriver	INFO	Listening on 127.0.0.1:64768
+1676354849482	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64769" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilex49ooS"
+1676354849822	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676354849826	Marionette	INFO	Listening on port 64776
+WebDriver BiDi listening on ws://127.0.0.1:64769
+Read port: 64776
+1676354850144	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilex49ooS\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64769/devtools/browser/021380c9-3faa-4c74-bd49-3281ae44574b
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676355020433	Marionette	INFO	Stopped listening on port 64776
+Dynamically enable window occlusion 1
+!!! error running onStopped callback: TypeError: callback is not a function
+1676355030282	geckodriver	INFO	Listening on 127.0.0.1:64991
+1676355033430	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64992" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilevGRADO"
+1676355034121	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676355034128	Marionette	INFO	Listening on port 65003
+Read port: 65003
+WebDriver BiDi listening on ws://127.0.0.1:64992
+1676355034264	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilevGRADO\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64992/devtools/browser/64e5751f-7533-4861-8db1-eebb8d6a4532
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676355174665	Marionette	INFO	Stopped listening on port 65003
+Dynamically enable window occlusion 1
+1676355176879	geckodriver	INFO	Listening on 127.0.0.1:65147
+1676355179924	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "65148" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileVCDxjR"
+1676355180212	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676355180216	Marionette	INFO	Listening on port 65155
+Read port: 65155
+WebDriver BiDi listening on ws://127.0.0.1:65148
+1676355180325	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileVCDxjR\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:65148/devtools/browser/a7e4929c-a78b-4cec-9292-f112d37424b4
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676355296420	Marionette	INFO	Stopped listening on port 65155
+Dynamically enable window occlusion 1
+1676355298042	geckodriver	INFO	Listening on 127.0.0.1:65197
+1676355301073	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "65198" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileNBavTI"
+1676355301463	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676355301470	Marionette	INFO	Listening on port 65205
+Read port: 65205
+WebDriver BiDi listening on ws://127.0.0.1:65198
+1676355301581	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileNBavTI\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:65198/devtools/browser/cf7e7288-f018-4a46-bcaa-85a705696975
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676355771080	Marionette	INFO	Stopped listening on port 65205
+Dynamically enable window occlusion 1
+2	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676355767169	Marionette	INFO	Listening on port 53532
+WebDriver BiDi listening on ws://127.0.0.1:53525
+Read port: 53532
+1676355767412	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile3lMTSb\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:53525/devtools/browser/86eff0b6-55d0-471d-9564-d42b824309b3
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676356049553	Marionette	INFO	Stopped listening on port 53532
+Dynamically enable window occlusion 1
+8728
+Read port: 58728
+WebDriver BiDi listening on ws://127.0.0.1:58721
+1676355970492	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile4vFMjP\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58721/devtools/browser/d05036e4-797b-4857-821c-701deb4404c1
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.error: (new TypeError("lazy.AsyncShutdown.profileBeforeChange is undefined", "resource://services-settings/Database.jsm", 510))
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676356048906	Marionette	INFO	Stopped listening on port 58728
+Dynamically enable window occlusion 1
+1676356051553	geckodriver	INFO	Listening on 127.0.0.1:58842
+1676356054595	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58843" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilemuPRzl"
+1676356054955	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676356054959	Marionette	INFO	Listening on port 58851
+Read port: 58851
+WebDriver BiDi listening on ws://127.0.0.1:58843
+1676356055088	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilemuPRzl\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58843/devtools/browser/e0b9ba06-3a14-4911-96c2-6d77132b1b75
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676356103178	Marionette	INFO	Stopped listening on port 58851676356103258	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58931" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilek6ZYzV"
+1676356103661	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676356103670	Marionette	INFO	Listening on port 58938
+Read port: 58938
+WebDriver BiDi listening on ws://127.0.0.1:58931
+1676356103852	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilek6ZYzV\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58931/devtools/browser/45624576-93d8-4b37-b515-4ab25c487b25
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.error: (new TypeError("lazy.AsyncShutdown.profileBeforeChange is undefined", "resource://services-settings/Database.jsm", 510))
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676356175515	Marionette	INFO	Stopped listening on port 58938
+Dynamically enable window occlusion 1
+1676356177224	geckodriver	INFO	Listening on 127.0.0.1:58998
+1676356180253	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58999" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileaCBQLT"
+1676356180549	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676356180553	Marionette	INFO	Listening on port 59006
+Read port: 59006
+WebDriver BiDi listening on ws://127.0.0.1:58999
+1676356180662	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileaCBQLT\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58999/devtools/browser/4d25a819-26d1-4d25-9d60-e1164f661bea
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.error: (new TypeError("lazy.AsyncShutdown.profileBeforeChange is undefined", "resource://services-settings/Database.jsm", 510))
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, 1676356792120	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "59251" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileS4hRsq"
+1676356792448	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676356792452	Marionette	INFO	Listening on port 59258
+Read port: 59258
+WebDriver BiDi listening on ws://127.0.0.1:59251
+1676356792604	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileS4hRsq\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59251/devtools/browser/5de958e6-139a-46dc-9821-01f140d84099
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676356879687	Marionette	INFO	Stopped listening on port 59258
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "59301" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile76DNm5"
+1676356874111	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676356874116	Marionette	INFO	Listening on port 59308
+WebDriver BiDi listening on ws://127.0.0.1:59301
+Read port: 59308
+1676356874381	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile76DNm5\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59301/devtools/browser/6ed8c0ce-805a-4006-b2f4-05c961c139de
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.error: (new TypeError("lazy.AsyncShutdown.profileBeforeChange is undefined", "resource://services-settings/Database.jsm", 510))
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, 1676357102238	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "59409" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile9iSEoe"
+1676357102599	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676357102604	Marionette	INFO	Listening on port 59416
+WebDriver BiDi listening on ws://127.0.0.1:59409
+Read port: 59416
+1676357102863	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile9iSEoe\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59409/devtools/browser/11e1c6c0-1d0b-4e8d-a9a1-bb654f3b17f0
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.error: (new TypeError("lazy.AsyncShutdown.profileBeforeChange is undefined", "resource://services-settings/Database.jsm", 510))
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676357974285	Marionette	INFO	Stopped listening on port 59416
+Dynamically enable window occlusion 1
+earchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileMfTS03\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59925/devtools/browser/e48982a8-e8c3-47cd-9c0c-298abec6e643
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676357721456	Marionette	INFO	Stopped listening on port 59934
+Dynamically enable window occlusion 1
+JavaScript error: , line 0: NetworkError: FetchEvent.respondWith() Promise rejected
+-debugging-port" "59996" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileRyKxVh"
+1676357654988	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676357654993	Marionette	INFO	Listening on port 60003
+WebDriver BiDi listening on ws://127.0.0.1:59996
+Read port: 60003
+1676357655250	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileRyKxVh\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59996/devtools/browser/56f56a37-ab02-4c2b-a758-ca787b52ffd2
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676357722122	Marionette	INFO	Stopped listening on port 60003
+Dynamically enable window occlusion 1
+1676357976401	geckodriver	INFO	Listening on 127.0.0.1:60414
+1676357979424	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "60415" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileLNkAyB"
+1676357980252	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676357980256	Marionette	INFO	Listening on port 60423
+Read port: 60423
+WebDriver BiDi listening on ws://127.0.0.1:60415
+1676357980395	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileLNkAyB\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60415/devtools/browser/fbf22fb4-f26f-4628-8c28-766821a1d1f6
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676358160675	Marionette	INFO	Stopped listening on port 60423
+Dynamically enable window occlusion 1
+1676358162510	geckodriver	INFO	Listening on 127.0.0.1:57379
+1676358165551	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57380" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileof7Kgr"
+1676358165897	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676358165903	Marionette	INFO	Listening on port 57387
+WebDriver BiDi listening on ws://127.0.0.1:57380
+Read port: 57387
+1676358166128	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileof7Kgr\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57380/devtools/browser/a7e7f17e-86db-4d1e-a5f5-bd086878e101
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676358463365	Marionette	INFO	Stopped listening on port 57387
+Dynamically enable window occlusion 1
+7487
+Read port: 57487
+WebDriver BiDi listening on ws://127.0.0.1:57479
+1676358285055	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileaF7Eg4\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57479/devtools/browser/49b48bca-1c46-4cfd-a338-95fa890b2abe
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676358464458	Marionette	INFO	Stopped listening on port 57487
+Dynamically enable window occlusion 1
+5302
+Read port: 55302
+WebDriver BiDi listening on ws://127.0.0.1:55294
+1676358437326	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofiledZzkbS\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55294/devtools/browser/624124d7-14fa-4d9b-9138-f6f640bebdb1
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, 1676358822626	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56673" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilexcXbxc"
+1676358822937	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676358822941	Marionette	INFO	Listening on port 56682
+Read port: 56682
+WebDriver BiDi listening on ws://127.0.0.1:56673
+1676358823055	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilexcXbxc\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56673/devtools/browser/578ace5c-c2a6-441e-9a16-86c33f94be9b
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676358981899	Marionette	INFO	Stopped listening on port 56682
+Dynamically enable window occlusion 1
+1676358983165	geckodriver	INFO	Listening on 127.0.0.1:56843
+1676358986211	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56844" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileCjUIJu"
+1676358986551	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676358986556	Marionette	INFO	Listening on port 56852
+WebDriver BiDi listening on ws://127.0.0.1:56844
+Read port: 56852
+1676358986808	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileCjUIJu\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56844/devtools/browser/d6d17e3a-dd6e-4ccd-9b89-e97167ab3e1d
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.error: (new TypeError("lazy.AsyncShutdown.profileBeforeChange is undefined", "resource://services-settings/Database.jsm", 510))
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676359191737	Marionette	INFO	Stopped listening on port 56852
+Dynamically enable window occlusion 1
+JavaScript error: , line 0: NetworkError: FetchEvent.respondWith() Promise rejected
+1676359194556	geckodriver	INFO	Listening on 127.0.0.1:57037
+1676359197601	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57038" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileXxCCXg"
+1676359197980	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676359197985	Marionette	INFO	Listening on port 57046
+Read port: 57046
+WebDriver BiDi listening on ws://127.0.0.1:57038
+1676359198165	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileXxCCXg\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57038/devtools/browser/8003ada3-f553-426d-a325-ca220a36cec6
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676359282191	geckodriver	INFO	Listening on 127.0.0.1:57112
+1676359285243	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57113" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileyMHphq"
+1676359285568	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676359285572	Marionette	INFO	Listening on port 57120
+Read port: 57120
+WebDriver BiDi listening on ws://127.0.0.1:57113
+1676359285702	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileyMHphq\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57113/devtools/browser/94b5f384-9c5f-412a-ab84-6b44962b8160
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+console.warn: "IGNORED REDUX ACTION:" "MESSAGES_ADD"
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: , line 0: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676359977740	Marionette	INFO	Stopped listening on port 57120
+Dynamically enable window occlusion 1
+ile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilevacLZC"
+1676359979839	geckodriver	INFO	Listening on 127.0.0.1:51817
+1676359982875	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "51818" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilegvIiAl"
+1676359983400	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676359983418	Marionette	INFO	Listening on port 51825
+Read port: 51825
+WebDriver BiDi listening on ws://127.0.0.1:51818
+1676359983666	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilegvIiAl\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:51818/devtools/browser/d4c37b9e-cba9-4626-a277-7ba35c671d81
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676360052125	Marionette	INFO	Stopped listening on port 51825
+Dynamically enable window occlusion 1
+1676360053445	geckodriver	INFO	Listening on 127.0.0.1:51882
+1676360056494	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "51883" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilegKYmnO"
+1676360056868	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676360056873	Marionette	INFO	Listening on port 51890
+Read port: 51890
+WebDriver BiDi listening on ws://127.0.0.1:51883
+1676360057053	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilegKYmnO\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:51883/devtools/browser/34a27197-5e26-4078-b629-25ccee3ca8d8
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 572: NotFoundError: No such JSWindowActor 'DevToolsFrame'
+1676360254231	Marionette	INFO	Stopped listening on port 51890
+Dynamically enable window occlusion 1
+1676360811273	geckodriver	INFO	Listening on 127.0.0.1:56074
+1676360814326	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56075" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileA1fu2O"
+1676360815222	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676360815232	Marionette	INFO	Listening on port 56082
+Read port: 56082
+WebDriver BiDi listening on ws://127.0.0.1:56075
+1676360815385	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileA1fu2O\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56075/devtools/browser/609f035d-08f0-49dd-9cb9-258f21d1858f
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676360927820	geckodriver	INFO	Listening on 127.0.0.1:55138
+1676360930850	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55139" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile6x0Nf8"
+1676360931209	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676360931213	Marionette	INFO	Listening on port 55154
+Read port: 55154
+WebDriver BiDi listening on ws://127.0.0.1:55139
+1676360931359	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile6x0Nf8\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55139/devtools/browser/67e6cce0-2ab6-4279-8e3d-dbd26ec00b75
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676361765964	geckodriver	INFO	Listening on 127.0.0.1:55668
+1676361769016	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55669" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileC3DuGA"
+1676361769946	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676361769952	Marionette	INFO	Listening on port 55677
+Read port: 55677
+WebDriver BiDi listening on ws://127.0.0.1:55669
+1676361770088	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileC3DuGA\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55669/devtools/browser/0422e464-6d60-4859-ac8e-2229359bdc5c
+[Parent 30008, IPC I/O Parent] WARNING: DuplicateHandle failed for handle 0 in TransferHandles: file /builds/worker/checkouts/gecko/ipc/chromium/src/chrome/common/ipc_channel_win.cc:777
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676361890046	geckodriver	INFO	Listening on 127.0.0.1:55796
+1676361893073	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55797" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileTRBuJg"
+1676361893412	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676361893417	Marionette	INFO	Listening on port 55804
+WebDriver BiDi listening on ws://127.0.0.1:55797
+Read port: 55804
+1676361893724	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileTRBuJg\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55797/devtools/browser/fdd6944e-e0b4-4435-aff2-0ba7d13f2cf8
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676361936705	Marionette	INFO	Stopped listening on port 55801676361939289	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55866" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilekp6OId"
+1676361939854	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676361939866	Marionette	INFO	Listening on port 55877
+Read port: 55877
+WebDriver BiDi listening on ws://127.0.0.1:55866
+1676361940124	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilekp6OId\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55866/devtools/browser/c50bbb02-1115-4c26-8a8c-0e87b9ce15da
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676363490384	geckodriver	INFO	Listening on 127.0.0.1:64533
+1676363493410	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64534" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofiledumuB3"
+1676363493746	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676363493751	Marionette	INFO	Listening on port 64541
+WebDriver BiDi listening on ws://127.0.0.1:64534
+Read port: 64541
+1676363493990	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofiledumuB3\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64534/devtools/browser/b748bc93-d119-4090-ae76-094c986ddcb2
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676363701148	geckodriver	INFO	Listening on 127.0.0.1:64661
+1676363704193	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "64662" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileK95QPn"
+1676363704681	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676363704691	Marionette	INFO	Listening on port 64682
+Read port: 64682
+WebDriver BiDi listening on ws://127.0.0.1:64662
+1676363704887	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileK95QPn\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:64662/devtools/browser/210d595d-8bb8-480d-8340-95e8f65f0ec0
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1676364764154	Marionette	INFO	Stopped listening on port 64681676364764810	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "65013" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileQfr2so"
+1676364765185	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676364765190	Marionette	INFO	Listening on port 65020
+Read port: 65020
+WebDriver BiDi listening on ws://127.0.0.1:65013
+1676364765355	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileQfr2so\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:65013/devtools/browser/521ca75c-dc90-4487-98da-0cb1fbc62247
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676364888215	Marionette	INFO	Stopped listening on port 65020
+Dynamically enable window occlusion 1
+1676365320791	geckodriver	INFO	Listening on 127.0.0.1:56055
+1676365323836	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56056" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileq7baPS"
+1676365324254	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365324261	Marionette	INFO	Listening on port 56063
+Read port: 56063
+WebDriver BiDi listening on ws://127.0.0.1:56056
+1676365324448	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileq7baPS\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56056/devtools/browser/4020e760-8976-4dfc-81fb-7e039f05d99b
+1676365328469	Marionette	INFO	Stopped listening on port 56063
+Dynamically enable window occlusion 1
+1676365338043	geckodriver	INFO	Listening on 127.0.0.1:56105
+1676365341082	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56106" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilepeu6JV"
+1676365341428	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365341436	Marionette	INFO	Listening on port 56114
+WebDriver BiDi listening on ws://127.0.0.1:56106
+Read port: 56114
+1676365341637	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilepeu6JV\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56106/devtools/browser/58aa0344-1bc5-4606-926c-ef6b16896ced
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676365392882	Marionette	INFO	Stopped listening on port 56111676365395373	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56168" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilewJOSFz"
+1676365396111	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365396138	Marionette	INFO	Listening on port 56177
+Read port: 56177
+WebDriver BiDi listening on ws://127.0.0.1:56168
+1676365396349	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilewJOSFz\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56168/devtools/browser/482fc2b2-c43d-4c3c-bc57-8c674fc048ac
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676365481754	Marionette	INFO	Stopped listening on port 56171676365483262	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "60966" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilevDbcox"
+1676365483604	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365483609	Marionette	INFO	Listening on port 60973
+WebDriver BiDi listening on ws://127.0.0.1:60966
+Read port: 60973
+1676365483855	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilevDbcox\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60966/devtools/browser/28dfacaf-243b-4e04-88c1-c48238eb1c93
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676365657181	Marionette	INFO	Stopped listening on port 60973
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61069" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilezhi7Vo"
+1676365589222	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365589227	Marionette	INFO	Listening on port 61077
+Read port: 61077
+WebDriver BiDi listening on ws://127.0.0.1:61069
+1676365589397	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilezhi7Vo\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61069/devtools/browser/09660bd4-b1c7-4e48-9f0e-e8739a689fd0
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676365655280	geckodriver	INFO	Listening on 127.0.0.1:56763
+1676365658317	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56764" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile59d5Y1"
+1676365659130	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365659137	Marionette	INFO	Listening on port 56771
+Read port: 56771
+WebDriver BiDi listening on ws://127.0.0.1:56764
+1676365659299	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile59d5Y1\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56764/devtools/browser/c96ac047-6b80-4a93-8325-308c0f6bc54a
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676365792879	geckodriver	INFO	Listening on 127.0.0.1:56888
+1676365795947	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56889" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileXAAeVB"
+1676365796278	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676365796284	Marionette	INFO	Listening on port 56906
+WebDriver BiDi listening on ws://127.0.0.1:56889
+Read port: 56906
+1676365796565	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileXAAeVB\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56889/devtools/browser/b48bc428-c223-4d39-b6d7-5046c5dccf0a
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366215113	geckodriver	INFO	Listening on 127.0.0.1:57243
+1676366218138	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57244" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilezsvVWe"
+1676366219104	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366219112	Marionette	INFO	Listening on port 57256
+Read port: 57256
+WebDriver BiDi listening on ws://127.0.0.1:57244
+1676366219354	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilezsvVWe\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57244/devtools/browser/a1d2b655-7d45-4b53-9e51-c009251e28db
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366327756	geckodriver	INFO	Listening on 127.0.0.1:57349
+1676366330781	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57350" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilemc8r1K"
+1676366331534	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366331538	Marionette	INFO	Listening on port 57357
+Read port: 57357
+WebDriver BiDi listening on ws://127.0.0.1:57350
+1676366331681	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilemc8r1K\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57350/devtools/browser/c2fbfca9-ebd1-4146-b49e-a569577bc09a
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366413854	Marionette	INFO	Stopped listening on port 57351676366415224	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57399" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilee7wBOT"
+1676366418286	geckodriver	INFO	Listening on 127.0.0.1:57405
+1676366421309	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57406" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilelG2Evo"
+1676366421638	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366421643	Marionette	INFO	Listening on port 57413
+WebDriver BiDi listening on ws://127.0.0.1:57406
+Read port: 57413
+1676366421919	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilelG2Evo\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57406/devtools/browser/4cb0fe8a-6c8a-4e75-ab57-c1701d01df43
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366484122	geckodriver	INFO	Listening on 127.0.0.1:57448
+1676366487157	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57449" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileCAiB43"
+1676366487530	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366487537	Marionette	INFO	Listening on port 57457
+Read port: 57457
+WebDriver BiDi listening on ws://127.0.0.1:57449
+1676366487729	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileCAiB43\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57449/devtools/browser/05625c0d-7ef7-49ac-9ecd-838e359beafc
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366521157	geckodriver	INFO	Listening on 127.0.0.1:57492
+1676366538014	geckodriver	INFO	Listening on 127.0.0.1:57499
+1676366541042	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57500" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileKrSGjQ"
+1676366541398	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366541404	Marionette	INFO	Listening on port 57508
+WebDriver BiDi listening on ws://127.0.0.1:57500
+Read port: 57508
+1676366541578	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileKrSGjQ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57500/devtools/browser/27f7faf4-a78d-42e4-bae7-38ff6f27946f
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366579091	geckodriver	INFO	Listening on 127.0.0.1:57551
+1676366582139	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57552" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileC1wgCa"
+1676366582481	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366582487	Marionette	INFO	Listening on port 57560
+WebDriver BiDi listening on ws://127.0.0.1:57552
+Read port: 57560
+1676366582745	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileC1wgCa\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57552/devtools/browser/232932d3-424e-47be-b3e6-894ef1506a61
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676366606884	geckodriver	INFO	Listening on 127.0.0.1:57595
+1676366609907	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57596" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile7S4uNr"
+1676366610237	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676366610243	Marionette	INFO	Listening on port 57603
+WebDriver BiDi listening on ws://127.0.0.1:57596
+Read port: 57603
+1676366610507	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile7S4uNr\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:57596/devtools/browser/751a7eeb-6357-45cf-986b-a2607479d643
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1676368178585	geckodriver	INFO	Listening on 127.0.0.1:57988
+1676368181598	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "57989" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileF4Uvet"
+1676368182009	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676368182014	Marionette	INFO	Listening on port 57996
+Read port: 57996
+WebDriver BiDi listening on ws://127.0.0.1:57989
+1676368182194	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1676368855804	geckodriver	INFO	Listening on 127.0.0.1:58250
+1676368858827	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58251" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileAYvMvJ"
+1676368859326	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676368859332	Marionette	INFO	Listening on port 58258
+Read port: 58258
+WebDriver BiDi listening on ws://127.0.0.1:58251
+1676368859460	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileAYvMvJ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58251/devtools/browser/5b64b716-14ce-4a28-9e1c-aa6855c2b084
+1676368887212	Marionette	INFO	Stopped listening on port 58258
+Dynamically enable window occlusion 1
+1676369125171	geckodriver	INFO	Listening on 127.0.0.1:58399
+1676369128193	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58400" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileNYTLZF"
+1676369128990	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676369129011	Marionette	INFO	Listening on port 58408
+Read port: 58408
+WebDriver BiDi listening on ws://127.0.0.1:58400
+1676369129153	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileNYTLZF\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58400/devtools/browser/eba76c96-ccd5-429d-bf3b-2d26557fbc24
+1676369202515	geckodriver	INFO	Listening on 127.0.0.1:58457
+1676369205542	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58458" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilesSl65I"
+1676369205956	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676369205961	Marionette	INFO	Listening on port 58466
+Read port: 58466
+WebDriver BiDi listening on ws://127.0.0.1:58458
+1676369206081	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilesSl65I\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58458/devtools/browser/9ddf3a45-429b-44fd-9c95-4c3ed81be641
+1676369343578	geckodriver	INFO	Listening on 127.0.0.1:58541
+1676369346621	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58542" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileDk9CVM"
+1676369347105	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676369347114	Marionette	INFO	Listening on port 59771
+Read port: 59771
+WebDriver BiDi listening on ws://127.0.0.1:58542
+1676369347311	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileDk9CVM\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58542/devtools/browser/f3c404dd-eec8-4ed2-a83e-fa18d0ad9bcd
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1676370275318	geckodriver	INFO	Listening on 127.0.0.1:59901
+1676370278355	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "59902" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilec8dpSS"
+1676370278788	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676370278793	Marionette	INFO	Listening on port 59910
+Read port: 59910
+WebDriver BiDi listening on ws://127.0.0.1:59902
+1676370278905	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilec8dpSS\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59902/devtools/browser/19abb693-6bbe-4ddc-aa3a-c0948da88352
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676370606930	geckodriver	INFO	Listening on 127.0.0.1:59984
+1676370609959	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "59985" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilex22cVT"
+1676370610300	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676370610304	Marionette	INFO	Listening on port 59992
+WebDriver BiDi listening on ws://127.0.0.1:59985
+Read port: 59992
+1676370610561	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilex22cVT\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59985/devtools/browser/1232db0f-c5e7-48c1-b35d-4ffd206daa84
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676370870786	geckodriver	INFO	Listening on 127.0.0.1:60144
+1676370873797	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "60145" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileoMCVUH"
+1676370874576	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676370874581	Marionette	INFO	Listening on port 60152
+WebDriver BiDi listening on ws://127.0.0.1:60145
+Read port: 60152
+1676370874861	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileoMCVUH\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60145/devtools/browser/6e46b9f6-9f2a-4673-80c4-de0a56ba0535
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676371371639	geckodriver	INFO	Listening on 127.0.0.1:60243
+1676371374681	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "60244" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilee5NGTq"
+1676371375050	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371375055	Marionette	INFO	Listening on port 60252
+Read port: 60252
+WebDriver BiDi listening on ws://127.0.0.1:60244
+1676371375206	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilee5NGTq\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:60244/devtools/browser/0b2a8430-ee70-4f9e-8cff-1b85daf17dea
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1676372858719	Marionette	INFO	Stopped listening on port 60252
+Dynamically enable window occlusion 1
+fox.exe" "--marionette" "--remote-debugging-port" "61389" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile9AY7EK"
+1676371461465	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371461470	Marionette	INFO	Listening on port 61396
+Read port: 61396
+WebDriver BiDi listening on ws://127.0.0.1:61389
+1676371461612	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile9AY7EK\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61389/devtools/browser/781a8188-1d6b-4f61-9eb0-2df821d7ac0c
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676371635174	Marionette	INFO	Stopped listening on port 61396
+Dynamically enable window occlusion 1
+ng command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61436" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJRVl3W"
+1676371536369	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371536375	Marionette	INFO	Listening on port 61443
+WebDriver BiDi listening on ws://127.0.0.1:61436
+Read port: 61443
+1676371536622	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJRVl3W\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61436/devtools/browser/39c99a8e-7f8d-4ef6-8195-67e25eebc5c7
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676371634300	geckodriver	INFO	Listening on 127.0.0.1:61490
+1676371637350	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61491" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJxmEcv"
+1676371637668	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371637673	Marionette	INFO	Listening on port 61499
+Read port: 61499
+WebDriver BiDi listening on ws://127.0.0.1:61491
+1676371637791	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJxmEcv\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61491/devtools/browser/2fe5e8f9-0a57-4e7b-8a58-65df3e0d7b23
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676371675126	geckodriver	INFO	Listening on 127.0.0.1:61534
+1676371678159	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61535" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileWJFUcD"
+1676371678508	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371678514	Marionette	INFO	Listening on port 61542
+WebDriver BiDi listening on ws://127.0.0.1:61535
+Read port: 61542
+1676371678768	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1676371681114	geckodriver	INFO	Listening on 127.0.0.1:61549
+1676371684143	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61550" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilefV0aQO"
+1676371684503	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371684509	Marionette	INFO	Listening on port 61557
+WebDriver BiDi listening on ws://127.0.0.1:61550
+Read port: 61557
+1676371684717	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilefV0aQO\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61550/devtools/browser/89eb0283-4002-4235-a553-a7fc42bce88b
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676371789846	Marionette	INFO	Stopped listening on port 61557
+Dynamically enable window occlusion 1
+1676371866923	geckodriver	INFO	Listening on 127.0.0.1:61632
+1676371869950	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61633" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileHcFnj7"
+1676371870280	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371870285	Marionette	INFO	Listening on port 61640
+Read port: 61640
+WebDriver BiDi listening on ws://127.0.0.1:61633
+1676371870406	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileHcFnj7\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61633/devtools/browser/0ff0f1d5-cc7e-46a8-956c-8f14f2651a9b
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676371972665	geckodriver	INFO	Listening on 127.0.0.1:61703
+1676371975700	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "61704" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilexm56zW"
+1676371976518	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676371976522	Marionette	INFO	Listening on port 61711
+Read port: 61711
+WebDriver BiDi listening on ws://127.0.0.1:61704
+1676371976658	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofilexm56zW\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:61704/devtools/browser/f3afaa7f-70b6-4532-9c74-996c144d7f74
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676372361923	geckodriver	INFO	Listening on 127.0.0.1:55590
+1676372364963	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55591" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileguAlkA"
+1676372365301	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676372365305	Marionette	INFO	Listening on port 55598
+WebDriver BiDi listening on ws://127.0.0.1:55591
+Read port: 55598
+1676372365616	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileguAlkA\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55591/devtools/browser/ce86c8f4-4322-4f19-894e-0f63bc4f659f
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676372553179	geckodriver	INFO	Listening on 127.0.0.1:55647
+1676372556207	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55648" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileCEkxsd"
+1676372556589	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676372556599	Marionette	INFO	Listening on port 55655
+Read port: 55655
+WebDriver BiDi listening on ws://127.0.0.1:55648
+1676372556741	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileCEkxsd\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55648/devtools/browser/96d5c90b-c828-4630-b1ad-7df17bdce5d7
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676372664881	geckodriver	INFO	Listening on 127.0.0.1:54157
+1676372667899	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "54158" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileH074zp"
+1676372668309	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676372668313	Marionette	INFO	Listening on port 54165
+Read port: 54165
+WebDriver BiDi listening on ws://127.0.0.1:54158
+1676372668438	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileH074zp\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:54158/devtools/browser/fda2ee18-db31-4cfc-bc53-1a231dbfbcfd
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676446751380	geckodriver	INFO	Listening on 127.0.0.1:55962
+1676446754453	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "55963" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileVMUJ80"
+1676446754800	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676446754806	Marionette	INFO	Listening on port 55970
+WebDriver BiDi listening on ws://127.0.0.1:55963
+Read port: 55970
+1676446755057	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileVMUJ80\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:55963/devtools/browser/4a4be92d-cde8-40be-8b27-6a0374835285
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676446876530	geckodriver	INFO	Listening on 127.0.0.1:49257
+1676446879541	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "49258" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileoSdArg"
+1676446880482	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676446880487	Marionette	INFO	Listening on port 49265
+Read port: 49265
+WebDriver BiDi listening on ws://127.0.0.1:49258
+1676446880635	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileoSdArg\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:49258/devtools/browser/43c10bc1-7dfd-470a-9119-11b56cc7977e
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+WARNING: At least one completion condition is taking too long to complete. Conditions: [{"name":"SessionStore: flushing all windows","state":{"total":1,"current":0},"filename":"resource:///modules/sessionstore/SessionStore.sys.mjs","lineNumber":2171,"stack":["resource:///modules/sessionstore/SessionStore.sys.mjs:ssi_onQuitApplicationGranted:2171","resource:///modules/sessionstore/SessionStore.sys.mjs:ssi_observe:1085"]}] Barrier: quit-application-granted
+[Parent 9960, IPC I/O Parent] WARNING: pipe error: 232: file /builds/worker/checkouts/gecko/ipc/chromium/src/chrome/common/ipc_channel_win.cc:583
+Marionette threw an error: TypeError: browsingContext.currentWindowGlobal is null
+getMarionetteCommandsActorProxy/get/<@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:325:29
+observe@resource://gre/modules/AsyncShutdown.jsm:572:16
+
+console.error: "Marionette threw an error: TypeError: browsingContext.currentWindowGlobal is null\ngetMarionetteCommandsActorProxy/get/<@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:325:29\nobserve@resource://gre/modules/AsyncShutdown.jsm:572:16\n"
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 2183: TypeError: subject.QueryInterface is not a function
+A content process crashed and MOZ_CRASHREPORTER_SHUTDOWN is set, shutting down
+1676455107341	Marionette	INFO	Stopped listening on port 49265
+Dynamically enable window occlusion 1
+1676455316760	geckodriver	INFO	Listening on 127.0.0.1:53611
+1676455326920	geckodriver	INFO	Listening on 127.0.0.1:53617
+1676455329965	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "53618" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileXiSz7B"
+1676455330981	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676455330988	Marionette	INFO	Listening on port 53625
+WebDriver BiDi listening on ws://127.0.0.1:53618
+Read port: 53625
+1676455331257	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileXiSz7B\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:53618/devtools/browser/4f98b239-552b-4c9c-a0e7-2cf4ffc7d3f9
+1676455378195	geckodriver	INFO	Listening on 127.0.0.1:58231
+1676455381218	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58232" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileq0fTnf"
+1676455381604	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676455381608	Marionette	INFO	Listening on port 58239
+Read port: 58239
+WebDriver BiDi listening on ws://127.0.0.1:58232
+1676455381733	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileq0fTnf\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58232/devtools/browser/0a153882-3a7c-44b1-9a6a-b4560b65ec59
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+JavaScript warning: https://www.redditstatic.com/accountmanager/ssoOneTap.bba8089e75056ba87ffe.js, line 1: unreachable code after return statement
+1676523969314	geckodriver	INFO	Listening on 127.0.0.1:58878
+1676523973197	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "58879" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileRiX4He"
+1676523977706	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676523977720	Marionette	INFO	Listening on port 58895
+Read port: 58895
+WebDriver BiDi listening on ws://127.0.0.1:58879
+1676523978112	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileRiX4He\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:58879/devtools/browser/c53dc2b3-4eb1-4718-9dbc-3eff1a3fd956
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+WARNING: At least one completion condition is taking too long to complete. Conditions: [{"name":"SessionStore: flushing all windows","state":{"total":1,"current":0},"filename":"resource:///modules/sessionstore/SessionStore.sys.mjs","lineNumber":2171,"stack":["resource:///modules/sessionstore/SessionStore.sys.mjs:ssi_onQuitApplicationGranted:2171","resource:///modules/sessionstore/SessionStore.sys.mjs:ssi_observe:1085"]}] Barrier: quit-application-granted
+1676541522962	Marionette	INFO	Stopped listening on port 58895
+Dynamically enable window occlusion 1
+1676543523577	geckodriver	INFO	Listening on 127.0.0.1:59148
+1676543526526	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "59149" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile2ncsKD"
+1676543527989	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676543527996	Marionette	INFO	Listening on port 59156
+Read port: 59156
+WebDriver BiDi listening on ws://127.0.0.1:59149
+1676543528174	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile2ncsKD\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:59149/devtools/browser/9583bfef-93ec-43f4-81d0-e308db11d39e
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+Marionette threw an error: NotFoundError: WindowGlobalParent.getActor: No such JSWindowActor 'MarionetteCommands'
+getMarionetteCommandsActorProxy/get/<@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:325:65
+unregisterCommandsActor@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:396:15
+GeckoDriver.prototype.deleteSession@chrome://remote/content/marionette/driver.sys.mjs:2277:8
+onClosed@chrome://remote/content/marionette/server.sys.mjs:206:17
+close@chrome://remote/content/marionette/transport.sys.mjs:217:18
+onInputStreamReady@chrome://remote/content/marionette/transport.sys.mjs:371:14
+
+console.error: "Marionette threw an error: NotFoundError: WindowGlobalParent.getActor: No such JSWindowActor 'MarionetteCommands'\ngetMarionetteCommandsActorProxy/get/<@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:325:65\nunregisterCommandsActor@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:396:15\nGeckoDriver.prototype.deleteSession@chrome://remote/content/marionette/driver.sys.mjs:2277:8\nonClosed@chrome://remote/content/marionette/server.sys.mjs:206:17\nclose@chrome://remote/content/marionette/transport.sys.mjs:217:18\nonInputStreamReady@chrome://remote/content/marionette/transport.sys.mjs:371:14\n"
+1676544846087	geckodriver	INFO	Listening on 127.0.0.1:52007
+1676544849153	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "52008" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJ0C7rj"
+1676544850136	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676544850140	Marionette	INFO	Listening on port 52015
+WebDriver BiDi listening on ws://127.0.0.1:52008
+Read port: 52015
+1676544850451	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofileJ0C7rj\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:52008/devtools/browser/89d3bfec-0906-4545-b862-ae1de5a582b4
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+Marionette threw an error: NotFoundError: WindowGlobalParent.getActor: No such JSWindowActor 'MarionetteCommands'
+getMarionetteCommandsActorProxy/get/<@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:325:65
+unregisterCommandsActor@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:396:15
+GeckoDriver.prototype.deleteSession@chrome://remote/content/marionette/driver.sys.mjs:2277:8
+onClosed@chrome://remote/content/marionette/server.sys.mjs:206:17
+close@chrome://remote/content/marionette/transport.sys.mjs:217:18
+onInputStreamReady@chrome://remote/content/marionette/transport.sys.mjs:371:14
+
+console.error: "Marionette threw an error: NotFoundError: WindowGlobalParent.getActor: No such JSWindowActor 'MarionetteCommands'\ngetMarionetteCommandsActorProxy/get/<@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:325:65\nunregisterCommandsActor@chrome://remote/content/marionette/actors/MarionetteCommandsParent.sys.mjs:396:15\nGeckoDriver.prototype.deleteSession@chrome://remote/content/marionette/driver.sys.mjs:2277:8\nonClosed@chrome://remote/content/marionette/server.sys.mjs:206:17\nclose@chrome://remote/content/marionette/transport.sys.mjs:217:18\nonInputStreamReady@chrome://remote/content/marionette/transport.sys.mjs:371:14\n"
+1676545377110	geckodriver	INFO	Listening on 127.0.0.1:52195
+1676545380585	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "52196" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile07xsrE"
+1676545383402	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676545383408	Marionette	INFO	Listening on port 52213
+Read port: 52213
+WebDriver BiDi listening on ws://127.0.0.1:52196
+1676545383871	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile07xsrE\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:52196/devtools/browser/6571310e-e6ff-49c8-8d90-cdc5a8722efb
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+1676545482990	geckodriver	INFO	Listening on 127.0.0.1:56981
+1676545486031	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox/firefox.exe" "--marionette" "--remote-debugging-port" "56982" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile9oUYGd"
+1676545486890	Marionette	INFO	Marionette enabled
+Dynamically enable window occlusion 0
+1676545486895	Marionette	INFO	Listening on port 57028
+Read port: 57028
+WebDriver BiDi listening on ws://127.0.0.1:56982
+1676545487015	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\Elliot\\AppData\\Local\\Temp\\rust_mozprofile9oUYGd\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://127.0.0.1:56982/devtools/browser/8ffd72d8-befa-4977-a9bd-1994f51584e2
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://panel.vampirism.co."
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
